@@ -1,0 +1,95 @@
+
+header {
+    background-color: rgb(148, 48, 57);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+body{
+    background-image: url(bd.jfif);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+}
+nav {
+    background-color: rgb(90, 18, 23);
+    text-align: center;
+    padding: 10px 10px 10px 10px
+}
+
+nav li {
+    display: inline;
+    margin: 15px;
+}
+
+nav a {
+    color: rgb(149, 152, 187);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: rgb(237, 237, 225);
+}
+
+main {
+    text-align: center;
+    border: #3a1414;
+
+}
+.about-text{
+    color: #cea7a7;
+    line-height: 40px;
+    
+}
+.box1{
+    border: #3a1414;
+}
+.login-form {
+    background-color: rgb(156, 128, 24);
+    border: 1px solid rgba(213, 29, 29, 0.471);
+    padding: 20px;
+    idth: 250px;
+    
+}
+.login-form button {
+    background-color: #3a1414;
+    color: rgb(235, 225, 225);
+    box-shadow: 5px 10px 10px rgb(133, 8, 8,0.3);
+    border-style: none;
+    border-radius: 6px;
+    transition:opasity 0.7s;
+}
+
+.login-form button:hover {
+    background-color: rgb(75, 5, 9);
+    border-style: none;
+    cursor: pointer;
+    border-radius: 6px;
+    box-shadow: 5px 5px 10px rgba(221, 193, 7, 0.87)
+    ;
+}
+/* 36 */
+.aboutbox{
+    background-color: #b6d91b;
+    border: solid black;
+    font-weight: bold;
+    font-style: italic;
+}
+/* 37  rem & em*/
+span{
+    font-size: 2em;
+
+}
+/* Responsive Design */
+        
+
+.g{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center ;
+    gap: 15px;
+}
+.g img{
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+}
